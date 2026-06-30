@@ -88,7 +88,7 @@ Immersive Jurassic Park themed landing page featuring an animated entrance scree
 
 ---
 
-## Air Jurassic Experience
+## Dinosaur Categories
 
 <img src="mobile_output/image2.jpeg" width="260"/>
 
@@ -98,7 +98,7 @@ Experience flying prehistoric creatures in your surroundings using Augmented Rea
 
 ## Dinosaur Selection
 
-<img src="mobile_output/image3.jpeg" width="260"/>
+<img src="mobile_output/image4.jpeg" width="260"/>
 
 Browse different flying dinosaur species before placing them into the AR environment.
 
@@ -106,21 +106,19 @@ Browse different flying dinosaur species before placing them into the AR environ
 
 ## Land Jurassic
 
-<img src="mobile_output/image4.jpeg" width="260"/>
+<img src="mobile_output/image3.jpeg" width="260"/>
 
 Place realistic dinosaurs on detected surfaces and interact with them in real time.
 
 ---
 
-## Zone Selection
+## Sample Plane placed Dinosaur
 
 <img src="mobile_output/image5.jpeg" width="260"/>
 
-Choose between the Land Jurassic and Air Jurassic exploration modes.
-
 ---
 
-## Dinosaur Categories
+## Air Dinosaur
 
 <img src="mobile_output/image6.jpeg" width="260"/>
 
